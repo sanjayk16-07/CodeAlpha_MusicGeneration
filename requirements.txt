@@ -1,0 +1,5 @@
+torch
+music21
+pretty_midi
+numpy
+matplotlib
